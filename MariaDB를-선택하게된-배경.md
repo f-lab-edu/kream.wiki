@@ -11,6 +11,8 @@ GPL v2 라이선스를 따르는 순수한 오픈소스 프로젝트이기에 �
 라이센스 비용이 없음
 
 
+
+
 https://dev.mysql.com/doc/refman/8.0/en/mysql-enterprise-thread-pool.html
 https://dev.mysql.com/doc/refman/8.0/en/server-system-variables.html#sysvar_thread_pool_size
 https://mariadb.com/kb/en/thread-pool-system-status-variables/#thread_pool_max_threads
