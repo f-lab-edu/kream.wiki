@@ -38,14 +38,15 @@
 
 ### 브랜치 구성
 
-master
-	운영환경의 버전과 일치한다.
-develop
-	master 브랜치로부터 생성되어
-	각 feature에서 병합된 기능에 대해서 검증하기 위한 브랜치다.
-feature
-	모든 기능구현은 feature에서 진행된다.
-	develop 브랜치로부터 분리되어나와 develop으로 머지되며 기능구현이 완료되면, merge request를 통하여 팀원간 협의가 완료되면 master로 머지한다.
+- master
+	- 운영환경의 버전과 일치한다.
+- develop
+	- master 브랜치로부터 생성되어
+	- 각 feature에서 병합된 기능에 대해서 검증하기 위한 브랜치다.
+- feature
+	- 모든 기능구현은 feature에서 진행된다.
+	- develop 브랜치로부터 분리되어나와 develop으로 머지되며 기능구현이 완료되면, merge request를 통하여 팀원간 협의가 완료되면 master로 머지한다.
 
-###향후목표
-develop 브랜치에 merge 및 push까지 완료된 시점에 CI/CD를 자동화하여 테스트와 빌드를 거친 후 master에 배포
+
+### 향후목표
+- develop 브랜치에 merge 및 push까지 완료된 시점에 CI/CD를 자동화하여 테스트와 빌드를 거친 후 master에 배포
