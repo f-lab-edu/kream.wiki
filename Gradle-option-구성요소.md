@@ -44,7 +44,7 @@
 ### sesttings.gradle
 
 - 멀티프로젝트 설정시 사용해야하는 파일.
-- include를 통해서 rootProject가 다른 project를 포함하게 만들어 설정하는것이 가능하다.
+- include를 통해서 rootProject가 다른 project를 포함하게 만들어 설정하는것이 가능하다.    
 
 
     
