@@ -47,7 +47,7 @@
 - include를 통해서 rootProject가 다른 project를 포함하게 만들어 설정하는것이 가능하다.
 
 
-
+    
 **출처**  
 [https://docs.gradle.org/current/userguide/userguide.html](https://docs.gradle.org/current/userguide/userguide.html)  
 [https://bloowhale.tistory.com/64](https://bloowhale.tistory.com/64)  
