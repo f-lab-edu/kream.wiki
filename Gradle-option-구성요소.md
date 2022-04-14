@@ -49,8 +49,6 @@
 
 
 **출처**  
-[https://docs.gradle.org/current/userguide/userguide.html](https://docs.gradle.org/current/userguide/userguide.html)
-
-[https://bloowhale.tistory.com/64](https://bloowhale.tistory.com/64)
-
+[https://docs.gradle.org/current/userguide/userguide.html](https://docs.gradle.org/current/userguide/userguide.html)  
+[https://bloowhale.tistory.com/64](https://bloowhale.tistory.com/64)  
 [https://notpeelbean.tistory.com/entry/gradle-buildscript-dependencies-와-dependencies-의-차이](https://notpeelbean.tistory.com/entry/gradle-buildscript-dependencies-%EC%99%80-dependencies-%EC%9D%98-%EC%B0%A8%EC%9D%B4)
